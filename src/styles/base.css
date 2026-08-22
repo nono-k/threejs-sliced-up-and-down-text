@@ -60,6 +60,7 @@ button {
 
 canvas {
   display: block;
+  width: 100%;
 }
 
 summary::-webkit-details-marker {
@@ -68,4 +69,11 @@ summary::-webkit-details-marker {
 
 summary {
   display: block;
+}
+
+.bg {
+  /* background: #000; */
+  background: #eee;
+  width: 100%;
+  height: 100vh;
 }
