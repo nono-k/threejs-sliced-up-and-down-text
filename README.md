@@ -7,7 +7,7 @@ Three.jsでビートに同期するグリッチテキストを作る
 
 ## 解説記事
 
-[Three.jsでビートに同期するグリッチテキストを作る](https://hypb.dev/articles/threejs-text-cylinder/)
+[Three.jsでビートに同期するグリッチテキストを作る](https://hypb.dev/articles/threejs-sliced-up-and-down-text/)
 
 ## Demo
 
